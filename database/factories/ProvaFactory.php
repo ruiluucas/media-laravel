@@ -22,6 +22,7 @@ class ProvaFactory extends Factory
             'aluno_id' => Aluno::factory(),
             'data' => fake()->date(),
             'nota_adicional' => fake()->randomFloat(2, 0, 10),
+            'nota_recuperacao' => null,
         ];
     }
 }
